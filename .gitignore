@@ -1,0 +1,4 @@
+*.log
+.env
+minio_data/
+node_modules/
